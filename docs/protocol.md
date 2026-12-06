@@ -120,7 +120,7 @@ Cross-validation was considered and not used. A validation difference under ~0.0
 
 ## Addendum 4: active learning with a query-by-committee (2026-10-13, before round 1)
 
-**Pool:** crops of `damage_region` boxes from Roboflow `damage-region-dataset`, with the padding measured on the labelled crops. Photos already in the labelled set are excluded.
+**Pool:** crops of `damage_region` boxes from Roboflow `damage-region-dataset`, with the padding measured on the labelled crops. Photos already in the labelled set are excluded. The boxes in `damage-region-dataset` were found with SAM 3, so the pool, test 2 and test 3 are SAM 3 crops.
 
 **Committee:** 5 members × 3 seeds. Members chosen for training-paradigm diversity (Gontijo-Lopes 2022; Melville 2004); 5 members per Lakshminarayanan 2017 and Beluch 2018.
 - DINOv3 ViT-S partial @448

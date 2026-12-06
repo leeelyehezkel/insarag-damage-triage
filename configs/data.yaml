@@ -17,7 +17,7 @@ sources:
   detection_gt:        # 361 photos with hand-corrected building boxes and A–F grades (255 / 54 / 52), COCO export;
     project: disaster-scene-cvat-box-repair   # used to choose the SAM 3 prompts and thresholds (notebook 00)
     version: 2
-  pool_photos:         # uncropped photos with building boxes, from which the pool crops were cut (for reference)
+  pool_photos:         # uncropped photos with the SAM 3 building boxes from which the pool, test 2 and test 3 crops were cut
     project: damage-region-dataset
     version: 1
 
